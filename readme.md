@@ -1,9 +1,9 @@
-#Cambios aplicados PEP 8
+# Cambios aplicados PEP 8
 
-##-Nombres mas descrictivos
+## -Nombres mas descrictivos
 
-##-Espaciado entre los bloques logicos y las funciones
+## -Espaciado entre los bloques logicos y las funciones
 
-##-Comentarios mas claros
+## -Comentarios mas claros
 
-##-Mejora en la sangria para mayor legibilidad
+## -Mejora en la sangria para mayor legibilidad
